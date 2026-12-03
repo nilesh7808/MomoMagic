@@ -1,4 +1,4 @@
-package com.momohouse;
+package com.momomagic;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -25,7 +25,7 @@ public class OrderServer {
     server.createContext("/api/health", exchange -> respond(exchange, 200, "{\"status\":\"ok\"}"));
     server.setExecutor(Executors.newFixedThreadPool(8));
     server.start();
-    System.out.println("Momo House API listening on http://localhost:" + port);
+    System.out.println("Momo Magic API listening on http://localhost:" + port);
   }
 
   private static void handleOrder(HttpExchange exchange) throws IOException {
